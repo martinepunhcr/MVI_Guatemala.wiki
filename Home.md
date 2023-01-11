@@ -1,6 +1,6 @@
-# MVI_Guatemala wiki!
+# Municipal Vulnerability Index Guatemala Wiki
 
-In this wiki you can find the metadata of all indicators used in the MVI project
+In this wiki you can find the metadata of all the indicators used for the MVI Guatemala, ordered by categories and dimensions.
 
 ## Dimension: Threats
 **Category: Humanitarian Access**
