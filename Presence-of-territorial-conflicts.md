@@ -4,7 +4,7 @@
 
 **Population type:** Country's total population
 
-## What does this indicator measure?
+### What does this indicator measure?
 
 **Definition:** A territorial conflict is defined as an opposition between two or more parties concerning a dispute over a resource (land, water, etc.), and it's distinguishable by a delimited territory in its influence.  The motives that originate the conflict can include the deterioration of property or infrastructure; a productive activity that is being created or amplified (like the mining industry); the presence of external negative effects that affect the community (pollution); and issues with access to services1.
 
@@ -12,7 +12,7 @@ To consider a confrontation between two actors in a territory as a conflict, it 
 
 **Calculation:** The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the level of conflict in a territory (administrative level 2). The maximum number of points (10) means a total state of conflict, meanwhile, 0 points mean there is no conflict.
 
-**Questionnaire:**
+### Questionnaire:
 
 **1. Is there an active exchange of violence between two or more well-defined groups in the community? (single choice question)**
 * Yes (pass to the next questions)
