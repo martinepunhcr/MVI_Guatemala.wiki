@@ -8,7 +8,7 @@
 
 ### What does this indicator measure?
 
-**Definition:** Organized crime is understood as a group of people that carry out illicit activities in a continuous manner through time. This implies that there is minimal structure inside the group and that it has an established source of revenue or benefits that help maintain the organization. Part of the mechanisms for the survival of the criminal group is the corruption of government officials and the use of violence to protect its operations.
+**Definition:** Organized crime is understood as a group of people that carry out illicit activities in a continuous manner through time. This implies that there is at least minimal structure inside the group and that it has an established source of revenue or benefits that help maintain the organization. Part of the mechanisms for the survival of the criminal group is the corruption of government officials and the use of violence to protect its operations.
 
 **Calculation:** The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the level of presence and impact of organized crime (administrative level 2).
 
@@ -37,13 +37,13 @@ The following questions have to be answered by each criminal organization enlist
 * People avoid some hours or areas because illicit activities are taking place.
 * Criminal groups seek revenue by extorting people and threatening them. There are murders often.
 
-**4. People has been forcibly displaced because of the presence of criminal organization?**
+**4. Do people have been forcibly displaced because of the presence of the criminal organization?**
 * People don't have the necessity of leaving the community because of the presence of these groups.
 * Every month there is news of someone leaving the community because of threats made by a criminal organization.
 * Individuals flee the communities every week because of threats.
 * Whole families have to flee because of threats.
 
-**5. How is the relationship between local authorities and organized crime?**
+**5. What is the relationship between local authorities and organized crime?**
 * Local authorities actively seek to fight criminal groups.
 * Local authorities recognize the presence of criminal groups but ignore them.
 * Local authorities accept bribes to facilitate the movement of illicit goods or activities.
@@ -51,7 +51,7 @@ The following questions have to be answered by each criminal organization enlist
 
 ### Indicator considerations
 
-**Comments and limitations:** The criminal groups that are answers to the first question obey the context of Guatemala, these have to be adapted to the context where the questionnaire is used.
+**Comments and limitations:** The criminal groups listed in the first question are related to the context of Guatemala, these groups need to be adapted to the context where the questionnaire is used.
 One challenge of this tool is its length. If there are many questions, there is a possibility that experts will not answer them. If this is not a risk for a specific context, other variables that could be measured are the following: geographical coverage of criminal organization (especially if it has a presence in other countries); the size of the group; if there is a clash between groups in the territory (and level of violence); and alliances between groups.
 
 ### Bibliography:
