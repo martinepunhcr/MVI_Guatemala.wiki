@@ -1,12 +1,10 @@
-# People in transit
-
 **Dimension:** Threats
 
 **Category:** Human mobility
 
 **Population type:** People in transit
 
-## What does this indicator measure?
+### What does this indicator measure?
 
 **Definition:** It is the number of people observed in a territory transiting through it that aren't from that region. The population of interest for this indicator is people that pass through the area, not for working or education reasons. Only migration and displaced people should be counted.
 
@@ -14,14 +12,18 @@
 
 ### Questionnaire:
 
-1. How frequent is it to see people passing through the territory?
-* There aren't any outsiders transiting the region.
-* There are seen individuals in transit occasionally.
-* Small groups (less than 5 people) of adults are seen transiting every few days.
-* Medium size groups (more than five but less than 15) or family units are seen transiting daily.
-* Big groups of people transit through the territory daily. A lot of family units are seen in transit.
+**1. How often there are people in human mobility transiting through the territory?**
+* Very often (daily)
+* Sometimes (a few days a week)
+* Never (no days of the week)
 
-2. Can you estimate the number of people that transit in the region by month?
+**2. On an average day, how many people in transit can be seen in the territory?** 
+(skip logic - this question will appear just for the first two answers of question 1)
+* Very few, at most one or two a day
+* Some, between 2 and 10 daily
+* Many, more than 10 people a day
+
+**3. Can you estimate the average number of people that transit the region by week?**
 (the answer is an estimated number)
 
 ### Indicator considerations:
