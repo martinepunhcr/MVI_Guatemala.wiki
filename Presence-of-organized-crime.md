@@ -43,6 +43,10 @@ The following questions have to be answered by each criminal organization enlist
 * Local authorities recognize the presence of criminal groups but ignore them.
 * Local authorities accept bribes to facilitate the movement of illicit goods or activities.
 * Local authorities deploy public resources in favor of criminal groups.
+
+**Comments and limitations:** The criminal groups that are answers to the first question obey the context of Guatemala, these have to be adapted to the context where the questionnaire is used.
+One challenge of this tool is its length. If there are many questions, there is a possibility that experts will not answer them. If this is not a risk for a specific context, other variables that could be measured are the following: geographical coverage of criminal organization (especially if it has a presence in other countries); the size of the group; if there is a clash between groups in the territory (and level of violence); and alliances between groups.
+
 **Bibliography:**
 1. United Nations Office on Drugs and Crime (2018). Definición de delincuencia organizada. Retrieved from https://www.unodc.org/e4j/es/organized-crime/module-1/key-issues/defining-organized-crime.html
 2. Beken, T.V. Risky business: A risk-based methodology to measure organized crime. Crime, Law and Social Change 41, 471–516 (2004). https://doi.org/10.1023/B:CRIS.0000039599.73924.af
