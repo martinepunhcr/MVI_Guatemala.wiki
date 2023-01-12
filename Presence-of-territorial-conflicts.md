@@ -1,12 +1,8 @@
-# Indicator name: Presence of territorial conflicts.
-
 **Dimension:** Threats
 
 **Category:** Humanitarian access
 
 **Population type:** Country's total population
-
-
 
 ## What does this indicator measure?
 
@@ -18,26 +14,26 @@ To consider a confrontation between two actors in a territory as a conflict, it 
 
 **Questionnaire:**
 
-1. Is there an active exchange of violence between two or more well-defined groups in the community? (single choice question)
+**1. Is there an active exchange of violence between two or more well-defined groups in the community? (single choice question)**
 * Yes (pass to the next questions)
 * No (0 points and the questionnaire ends)
 
-2. Which tools of confrontation are used by the parties involved? (multiple choice question) (total of 3 points)
+**2. Which tools of confrontation are used by the parties involved? (multiple choice question) (total of 3 points)**
 * Limitation of mobility. (0.75 points)
 * Use of assault weapons (0.75 points)
 * Use of rudimentary weapons (0.75 points)
 * Attack on households, crops, or other forms of private property (0.75 points)
 
-3. How long has the conflict endured? (single choice question) (total of 0.5 points)
+**3. How long has the conflict endured? (single choice question) (total of 0.5 points)**
 Less than a year (0 points)
 More than a year (0.5 points)
 
-4. How frequent are the confrontations? (single choice question) (total of 0.5 points)
+**4. How frequent are the confrontations? (single choice question) (total of 0.5 points)**
 * Once or more every month (0.5 points)
 * Once every six months (0.25 points)
 * Once a year (0 points)
 
-Which incidents are common in these confrontations? (multiple choice question) (total of 4 points)
+**Which incidents are common in these confrontations? (multiple choice question) (total of 4 points)**
 * Private property is harmed, burned, or destroyed. (0.5 points)
 * There are multiple people with wounds that require medical assistance. (0.5 points)
 * Citizens are killed. (0.5 points)
@@ -47,15 +43,18 @@ Which incidents are common in these confrontations? (multiple choice question) (
 * Economic activity has to be suspended (this includes the production, transportation of goods, commerce, and services) (0.5 points)
 * Police or army special forces are involved (0.5 points)
 
-What is the level of control local authorities have over the conflict? (single choice question) (total of 1 point)
+**What is the level of control local authorities have over the conflict? (single choice question) (total of 1 point)**
 * Government authorities try and manage to control the conflict.  (0 points)
 * Government authorities try to control the conflict but fail to do so. (0.5 points)
 * Government officials do not try or are not allowed to interfere in the conflict. (1 point)
+
+### Indicator considerations:
 
 **Data sources:**
 Expert consultation
 
 **Comments and limitations:** There is a possibility of having a dataset of territorial conflicts for the country of analysis. Instead of doing expert consultations, it would be advisable to use that data if it is disaggregated by geographical location.
 
-**Bibliography:**
+### Bibliography:
+
 1. Torre, A., Melot, R., Magsi, H. et al. Identifying and measuring land-use and proximity conflicts: methods and identification. SpringerPlus 3, 85 (2014). https://doi.org/10.1186/2193-1801-3-85
