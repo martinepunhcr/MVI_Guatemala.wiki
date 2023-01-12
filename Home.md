@@ -1,3 +1,5 @@
+![Marco analítico](https://user-images.githubusercontent.com/91616583/212156743-b5d42f8c-23ec-4fa4-94ee-f501fd7dc8f9.png)
+
 In this wiki you can find the metadata of all the indicators used for the MVI Guatemala, ordered by categories and dimensions.
 
 ## Threats
