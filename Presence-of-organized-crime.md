@@ -1,5 +1,3 @@
-# Indicator name: Presence of organized crime
-
 **Dimension:** Threats
 
 **Category:** Violence
