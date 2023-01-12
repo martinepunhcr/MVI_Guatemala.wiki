@@ -1,10 +1,9 @@
-# Indicator name: Quality of Education
-
 **Dimension:** Response capacity
 
 **Category:** Education
 
 **Population type:** country's total population
+
 
 ### What does this indicator measure?
 
@@ -19,6 +18,7 @@
 * **Output dimension:** This is the final outcome of the education system. It evaluates the level by which the education system helps students to assimilate all the expected knowledge, skills, and competencies desired.
 
 **Calculation:** The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the level of quality of education in a territory (administrative level 2). The maximum number of points (10) means a deficient educational system, meanwhile, 0 points represent an optimal educational system.
+
 
 ### Questionnaire:
 
@@ -49,6 +49,7 @@
 
 It should be noted that all these materials have to be financed through the education system budget and not by personal spending made by staff or families.
 
+
 ### Indicator considerations
 
 **Data sources:**
@@ -57,6 +58,7 @@ Expert consultation
 **Comments and limitations:** Before the deployment of this questionnaire, it should be assessed how much of this data is already available so there may be no need to use it. This questionnaire is an alternative for measuring education quality, but data that is already measured through quantitative methods should be preferred. This is the reason why the process and output dimensions are not covered in the questionnaire, many of the corresponding variables for both of them can be measured by quantitative data. For the process dimension indicators such as the completion rate, percentage of children over-age for grade, and out-of-school rate should be used. For the output dimension indicators like the percentage of students that have the expected level of proficiency in language and mathematics (or other topics) are recommended.
 
 Another decision before deployment is the delimitation of the object of study. This questionnaire is designed to cover only the public sector and primary and secondary education. The tool can be adapted if there is a need to cover other levels of education or the private sector.
+
 
 ### Bibliography:
 
