@@ -25,7 +25,7 @@ In this wiki you can find the metadata of all the indicators used for the MVI Gu
 * Rate of violence against women
 * Rate of domestic violence
 * Rate of violent incidents and demonstrations
-* Presence of criminal groups
+* [Presence of armed groups](https://github.com/martinepunhcr/MVI_Guatemala/wiki/Presence-of-organized-crime)
 
 ## Socioeconomic situation
 ### Food and Housing
