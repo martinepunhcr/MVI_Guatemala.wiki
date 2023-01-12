@@ -12,7 +12,7 @@
 
 **Calculation:** The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the level of presence and impact of organized crime (administrative level 2).
 
-1. Which of these groups are present in the territory?
+**1. Which of these groups are present in the territory?**
 * Barrio 18
 * MS13
 * Zetas
@@ -24,21 +24,24 @@ Specify which other:
 
 The following questions have to be answered by each criminal organization enlisted.
 
-2. How much do the community's people get involved with the criminal organization?
+**2. How much do the community's people get involved with the criminal organization?**
 * Locals know the group's existence but don't get involved. 
 * Some community members get involved in the groups by doing basic tasks. For example, locals function as watchers for intruders, the community provides basic supplies (such as food), and people work in the building of infrastructure.
 * A grand percentage of the community seeks revenues by actively getting involved with criminal groups with activities like being guards or moving illicit goods. Activities such as using local businesses for money laundering are included too.
 * Criminal groups actively recruit locals forcibly or not.
-3. Is the presence of the criminal group making a violent environment in the community?
+
+**3. Is the presence of the criminal group making a violent environment in the community?**
 * There isn't a violent environment.
 * People avoid some hours or areas because illicit activities are taking place.
 * Criminal groups seek revenue by extorting people and threatening them. There are murders often.
-4. People has been forcibly displaced because of the presence of criminal organization?
+
+**4. People has been forcibly displaced because of the presence of criminal organization?**
 * People don't have the necessity of leaving the community because of the presence of these groups.
 * Every month there is news of someone leaving the community because of threats made by a criminal organization.
 * Individuals flee the communities every week because of threats.
 * Whole families have to flee because of threats.
-5. How is the relationship between local authorities and organized crime?
+
+**5. How is the relationship between local authorities and organized crime?**
 * Local authorities actively seek to fight criminal groups.
 * Local authorities recognize the presence of criminal groups but ignore them.
 * Local authorities accept bribes to facilitate the movement of illicit goods or activities.
