@@ -2,11 +2,11 @@ In this wiki you can find the metadata of all the indicators used for the MVI Gu
 
 ### Threats
 **Humanitarian Access**
-[Presence of territorial conflicts](https://github.com/martinepunhcr/MVI_Guatemala/wiki/Territorial-Conflicts)
-Disaster Risks
 
-**Natural Disaster**
-Exposure Index
+[Presence of territorial conflicts](https://github.com/martinepunhcr/MVI_Guatemala/wiki/Territorial-Conflicts)
+
+**Disaster Risks**
+Natural Disaster Exposure Index
 
 **Human mobility**
 Number of refugees and asylum seekers
