@@ -1,47 +1,47 @@
 In this wiki you can find the metadata of all the indicators used for the MVI Guatemala, ordered by categories and dimensions.
 
-Threats
-Humanitarian Access
-
+### Threats
+**Humanitarian Access**
 [Presence of territorial conflicts](https://github.com/martinepunhcr/MVI_Guatemala/wiki/Territorial-Conflicts)
 Disaster Risks
 
-Natural Disaster Exposure Index
-Human mobility
+**Natural Disaster**
+Exposure Index
 
+**Human mobility**
 Number of refugees and asylum seekers
 Rate of deported population
 Rate of deported unaccompanied children
 Rate of people at risk of displacement
 Rate of internally displaced population
 Number of people in mixed movements transiting monthly
-Violence
 
+**Violence**
 Rate of crimes
 Rate of violence against women
 Rate of domestic violence
 Rate of violent incidents and demonstrations
 Presence of criminal groups
-Socioeconomic situation
-Food and Housing
 
+###Socioeconomic situation
+**Food and Housing**
 Vulnerability to food and nutrition insecurity index
 Average people per household
 Average people per dormitory (overcrowding)
 Population rate in collective housing and street situation
-Economy
 
+**Economy**
 Gini coefficient
 GDP per capita (US$ per year)
 % of people living under the poverty line
-Labour
 
+**Labour**
 Unemployment rate (+18)
 Child labor rate
 Formal employment rate
 Dependency ratio
-Vulnerable groups
 
+**Vulnerable groups**
 % of people with disabilities
 % of rural population
 % of Mayan population
@@ -50,15 +50,15 @@ Vulnerable groups
 % of Xinca population
 % Garifuna population
 % Ladino/Mestizo Population
-Response capacity
-Community
 
+###Response capacity
+**Community**
 Community Participation Index
 Presence of community/youth facilities
 Community inclusion/exclusion dynamics
 Shelter capacity rate
-Education
 
+**Education**
 [Quality of education](https://github.com/martinepunhcr/MVI_Guatemala/wiki/Quality-of-Education)
 Rate of educational establishments
 Rate of educational professionals
@@ -71,19 +71,19 @@ Literacy rate in people over 15 years of age
 Public spending on education per capita (in GTQ)
 Average students per teacher at all levels
 % achievement graduates (math and language)
-Justice
 
+**Justice**
 Rate of justice civil servants
 Rate of justice establishments
 Judicial case resolution rate
-Health
 
+**Health**
 Rate of health facilities
 Physician rate
 Conditions of health establishments
 Public spending on health per capita (in GTQ)
-Public services
 
+**Public services**
 Administrative management index
 Strategic Management Index
 Financial management index
