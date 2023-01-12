@@ -33,7 +33,7 @@ More than a year (0.5 points)
 * Once every six months (0.25 points)
 * Once a year (0 points)
 
-**Which incidents are common in these confrontations? (multiple choice question) (total of 4 points)**
+**5. Which incidents are common in these confrontations? (multiple choice question) (total of 4 points)**
 * Private property is harmed, burned, or destroyed. (0.5 points)
 * There are multiple people with wounds that require medical assistance. (0.5 points)
 * Citizens are killed. (0.5 points)
@@ -43,7 +43,7 @@ More than a year (0.5 points)
 * Economic activity has to be suspended (this includes the production, transportation of goods, commerce, and services) (0.5 points)
 * Police or army special forces are involved (0.5 points)
 
-**What is the level of control local authorities have over the conflict? (single choice question) (total of 1 point)**
+**5. What is the level of control local authorities have over the conflict? (single choice question) (total of 1 point)**
 * Government authorities try and manage to control the conflict.  (0 points)
 * Government authorities try to control the conflict but fail to do so. (0.5 points)
 * Government officials do not try or are not allowed to interfere in the conflict. (1 point)
