@@ -49,6 +49,8 @@ The following questions have to be answered by each criminal organization enlist
 
 ### Indicator considerations
 
+**Data sources:** Expert consultation
+
 **Comments and limitations:** The criminal groups listed in the first question are related to the context of Guatemala, these groups need to be adapted to the context where the questionnaire is used.
 One challenge of this tool is its length. If there are many questions, there is a possibility that experts will not answer them. If this is not a risk for a specific context, other variables that could be measured are the following: geographical coverage of criminal organization (especially if it has a presence in other countries); the size of the group; if there is a clash between groups in the territory (and level of violence); and alliances between groups.
 
