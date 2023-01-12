@@ -25,14 +25,14 @@ Specify which other:
 The following questions have to be answered by each criminal organization enlisted.
 
 2. How much do the community's people get involved with the criminal organization?
-* Locals know the group's existence, but don't get involved. 
-* Some community members get involved in the groups by doing basic tasks for the group. For example, locals function as watchers for intruders; the community provides basic supplies (such as food); and people work in the building of infrastructure.
+* Locals know the group's existence but don't get involved. 
+* Some community members get involved in the groups by doing basic tasks. For example, locals function as watchers for intruders, the community provides basic supplies (such as food), and people work in the building of infrastructure.
 * A grand percentage of the community seeks revenues by actively getting involved with criminal groups with activities like being guards or moving illicit goods. Activities such as using local businesses for money laundering are included too.
 * Criminal groups actively recruit locals forcibly or not.
-3. Is the presence of the criminal group making an environment of threat in the community?
-* There isn't an environment of threats or violent crimes made by the group.
+3. Is the presence of the criminal group making a violent environment in the community?
+* There isn't a violent environment.
 * People avoid some hours or areas because illicit activities are taking place.
-* Criminal groups seek revenue by extorting people and threatening them. There is murder news often.
+* Criminal groups seek revenue by extorting people and threatening them. There are murders often.
 4. People has been forcibly displaced because of the presence of criminal organization?
 * People don't have the necessity of leaving the community because of the presence of these groups.
 * Every month there is news of someone leaving the community because of threats made by a criminal organization.
