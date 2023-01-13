@@ -8,7 +8,7 @@ Category: Community
 
 Definition: A community facility is a physical place that benefits locals as a place for gathering for recreational, social, and educational activities. It can be managed by the government as a public service, by a private entity, or by a neighbor's committee.
 
-Calculation: The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the presence of adequate public facilities (administrative level 2). The maximum number of points (10) means that there is a good number of community facilities in good conditions, meanwhile, 0 means there aren't facilities at all or in poor conditions.
+Calculation: The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the presence of adequate public facilities (administrative level 2). The maximum number of points (10) means that there is a good number of community facilities in use, meanwhile, 0 means there aren't facilities and rarely used.
 
 Questionnaire:
 
