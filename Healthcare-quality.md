@@ -28,41 +28,41 @@ Calculation:  The indicator is calculated by expert consultation. The tool is a 
 * Less than five days a week.
 
 **Are 24-hour services available?**
-*Yes
-*No
+* Yes
+* No
 
 **How long are the waiting times for getting a basic health consultation?**
-*It is provided the same day people require it.
-*It takes more than one day to access it.
-*One week to have access.
-*More than one week.
+* It is provided the same day people require it.
+* It takes more than one day to access it.
+* One week to have access.
+* More than one week.
 
 **The services available in all the languages (primarily indigenous ones) of the community?**
-*All the staff speaks the languages of the region.
-*Some staff speaks the languages of the region.
-*Staff only speaks Spanish.
+* All the staff speaks the languages of the region.
+* Some staff speaks the languages of the region.
+* Staff only speaks Spanish.
 
 **How is the availability of medicines and other goods?**
-*There are enough medicines to cover the necessities of the patients.
-*Some medicines are available, and the patients must buy others.
-*All the medicines have to be bought by the patients.
+* There are enough medicines to cover the necessities of the patients.
+* Some medicines are available, and the patients must buy others.
+* All the medicines have to be bought by the patients.
 
 **How often do some people have to move to another region (or even country) to access health services unavailable in the community?
-*Very often (nearly all patients have to do it).
-*Sometimes (only for strong diseases).
-*Never
+* Very often (nearly all patients have to do it).
+* Sometimes (only for strong diseases).
+* Never
 
 **Has the medical staff denied services because of discrimination against these groups?**
-*LGBTQI+ community
-*Women
-*Mayan people
-*Xinkas
-*Afrodescendents
-*Garifuna
-*Refugees
-*Foreigners
-*Elder people
-*Kids and adolescents
+* LGBTQI+ community
+* Women
+* Mayan people
+* Xinkas
+* Afrodescendents
+* Garifuna
+* Refugees
+* Foreigners
+* Elder people
+* Kids and adolescents
 
 ### Indicator considerations:
 
