@@ -27,6 +27,8 @@ Questionnaire:
 10. Playgrounds
 11. Public bathrooms
 12. Natural parks
+13. Senior center
+14. Youth houses
 
 For every facility present in the community, answer this question:
 
