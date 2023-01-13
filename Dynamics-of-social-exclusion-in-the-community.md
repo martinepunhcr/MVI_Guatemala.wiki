@@ -45,7 +45,7 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 * Spaces of deliberation with local government officials.
 * Political parties.
 5. Are there any shared values in the community that may affect these groups? (trust and cooperative norms dimension)
-* Homophobia, transphobia
+* Homophobia, transphobia, or other discrimination against the LGBTQI+ community.
 * Sexism
 * Xenophobia
 * Racism
