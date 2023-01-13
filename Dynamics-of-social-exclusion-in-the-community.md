@@ -43,6 +43,7 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 * Public social gatherings like local celebrations, church services, or artistic activities.
 * Neighbors committees.
 * Spaces of deliberation with local government officials.
+* Political parties.
 5. Are there any shared values in the community that may affect these groups? (trust and cooperative norms dimension)
 * Homophobia, transphobia
 * Sexism
