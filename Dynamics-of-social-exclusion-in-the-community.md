@@ -36,17 +36,16 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 * There is an everyday interaction but they rarely make a strong friendship with them.
 * Neighbors acknowledge them but avoid social interaction.
 * Neighbors actively avoid any form of interaction and even don't see them as "neighbors".
-3. In an emergency, where do these groups seek help? (social network support dimension)
-* Seek and receive help from neighbors.
-* Seek but don't receive help from neighbors.
-* Only get help from people in their group.
-4. In which public spaces these groups are not allowed to participate?
+3. When these vulnerable groups need help or have an emergency, can they count on the support of the community? (social network support dimension)
+* Yes, the community supports them to the best of their abilities.
+* No, they seek help from the community, but they don't receive it.
+4. To which of these participatory spaces do vulnerable groups NOT have effective access?
 * Volunteering
 * Public social gatherings like local celebrations, church services, or artistic activities.
 * Neighbors committees.
 * Spaces of deliberation with local government officials.
 * Political parties.
-5. Are there any shared values in the community that may affect these groups? (trust and cooperative norms dimension)
+5. Are there any discriminatory patterns in the community that may affect these groups? (trust and cooperative norms dimension)
 * Homophobia, transphobia, or other discrimination against the LGBTQI+ community.
 * Sexism
 * Xenophobia
