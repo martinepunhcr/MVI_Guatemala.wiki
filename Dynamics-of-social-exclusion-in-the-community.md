@@ -20,7 +20,7 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 
 **Calculation:** The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the exclusion that vulnerable groups suffer in a territory (administrative level 2). The maximum number of points (10) means total discrimination of groups, meanwhile, 0 points represent total inclusion.
 
-### Questionnaire
+### Questionnaire:
 
 1. Are any of these vulnerable groups present in the community?
 * LGBTIQ+ community
