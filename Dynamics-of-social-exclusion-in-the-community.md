@@ -4,7 +4,7 @@
 
 **Category:** Community
 
-## What does this indicator measure?
+### What does this indicator measure?
 
 **Definition:** Social exclusion is the systematic distancing of some groups or individuals from everyday social structures. This includes a lack of access to resources, services, personal relationships, and any other form that affects daily societal participation.
 
@@ -20,6 +20,8 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 
 **Calculation:** The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the exclusion that vulnerable groups suffer in a territory (administrative level 2). The maximum number of points (10) means total discrimination of groups, meanwhile, 0 points represent total inclusion.
 
+### Questionnaire
+
 1. Are any of these vulnerable groups present in the community?
 * LGBTIQ+ community
 * Mayan people
@@ -34,7 +36,7 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 * There is an everyday interaction but they rarely make a strong friendship with them.
 * Neighbors acknowledge them but avoid social interaction.
 * Neighbors actively avoid any form of interaction and even don't see them as "neighbors".
-3. In which people do these groups rely when there is an emergency? (social network support dimension)
+3. In an emergency, where do these groups seek help? (social network support dimension)
 * Seek and receive help from neighbors.
 * Seek but don't receive help from neighbors.
 * Only get help from people in their group.
