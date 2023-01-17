@@ -20,6 +20,7 @@
 * Cartel Jalisco Nueva Generación
 * Los Huistas
 * Otro
+
 Specify which other:
 
 The following questions have to be answered by each criminal organization enlisted.
