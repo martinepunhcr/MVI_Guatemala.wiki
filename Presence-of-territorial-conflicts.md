@@ -25,8 +25,8 @@ To consider a confrontation between two actors in a territory as a conflict, it 
 * Attack on households, crops, or other forms of private property (0.75 points)
 
 **3. How long has the conflict endured? (single choice question) (total of 0.5 points)**
-Less than a year (0 points)
-More than a year (0.5 points)
+* Less than a year (0 points)
+* More than a year (0.5 points)
 
 **4. How frequent are the confrontations? (single choice question) (total of 0.5 points)**
 * Once or more every month (0.5 points)
