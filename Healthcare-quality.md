@@ -31,7 +31,7 @@ Calculation:  The indicator is calculated by expert consultation. The tool is a 
 * Yes
 * No
 
-** How long are the waiting times for getting a basic health consultation?**
+**How long are the waiting times for getting a basic health consultation?**
 * It is provided the same day people require it.
 * It takes more than one day to access it.
 * One week to have access.
@@ -47,7 +47,7 @@ Calculation:  The indicator is calculated by expert consultation. The tool is a 
 * Some medicines are available, and the patients must buy others.
 * All the medicines have to be bought by the patients.
 
-**How often do some people have to move to another region (or even country) to access health services unavailable in the community?
+**How often do some people have to move to another region (or even country) to access health services unavailable in the community?**
 * Very often (nearly all patients have to do it).
 * Sometimes (only for strong diseases).
 * Never
