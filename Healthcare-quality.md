@@ -31,7 +31,7 @@ Calculation:  The indicator is calculated by expert consultation. The tool is a 
 * Yes
 * No
 
-**How long are the waiting times for getting a basic health consultation?**
+** How long are the waiting times for getting a basic health consultation?**
 * It is provided the same day people require it.
 * It takes more than one day to access it.
 * One week to have access.
