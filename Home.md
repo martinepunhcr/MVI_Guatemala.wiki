@@ -1,4 +1,4 @@
-In this wiki you can find the metadata of all the indicators used for the MVI Guatemala, ordered by categories and dimensions.
+In this wiki you can find the metadata of all the indicators used for the MVI Guatemala, ordered by dimension and category.
 
 ## Threats
 
