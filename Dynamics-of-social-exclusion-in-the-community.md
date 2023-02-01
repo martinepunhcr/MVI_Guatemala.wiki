@@ -22,34 +22,34 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 
 ### Questionnaire:
 
-1. Are any of these vulnerable groups present in the community?
-* LGBTIQ+ community
-* Mayan people
-* Garífunas
-* Xinkas
-* Afrodescendants
-* Refugees
-* Foreign people
-* Women
-2. How do neighbors interact with individuals of these groups? (personal relationship dimension)
-* They talk to them daily, including common gatherings and leisure time.
-* There is an everyday interaction but they rarely make a strong friendship with them.
-* Neighbors acknowledge them but avoid social interaction.
-* Neighbors actively avoid any form of interaction and even don't see them as "neighbors".
+1. Are any of these vulnerable groups present in the community? (2 points in total)
+* LGBTIQ+ community (0.25 points)
+* Mayan people (0.25 points)
+* Garífunas (0.25 points)
+* Xinkas (0.25 points)
+* Afrodescendants (0.25 points)
+* Refugees (0.25 points)
+* Foreign people (0.25 points)
+* Women (0.25 points)
+2. How do neighbors interact with individuals of these groups? (personal relationship dimension) (2 points in total)
+* They talk to them daily, including common gatherings and leisure time. (0 points)
+* There is an everyday interaction but they rarely make a strong friendship with them. (0.66 points)
+* Neighbors acknowledge them but avoid social interaction. (1.3 points)
+* Neighbors actively avoid any form of interaction and even don't see them as "neighbors". (2 points)
 3. When these vulnerable groups need help or have an emergency, can they count on the support of the community? (social network support dimension)
-* Yes, the community supports them to the best of their abilities.
-* No, they seek help from the community, but they don't receive it.
-4. To which of these participatory spaces do vulnerable groups NOT have effective access?
-* Volunteering
-* Public social gatherings like local celebrations, church services, or artistic activities.
-* Neighbors committees.
-* Spaces of deliberation with local government officials.
-* Political parties.
-5. Are there any discriminatory patterns in the community that may affect these groups? (trust and cooperative norms dimension)
-* Homophobia, transphobia, or other discrimination against the LGBTQI+ community.
-* Sexism
-* Xenophobia
-* Racism
+* Yes, the community supports them to the best of their abilities. (0 points)
+* No, they seek help from the community, but they don't receive it. (2 points)
+4. To which of these participatory spaces do vulnerable groups NOT have effective access? (2 points in total)
+* Volunteering (0.4 points)
+* Public social gatherings like local celebrations, church services, or artistic activities. (0.4 points)
+* Neighbors committees. (0.4 points)
+* Spaces of deliberation with local government officials. (0.4 points)
+* Political parties. (0.4 points)
+5. Are there any discriminatory patterns in the community that may affect these groups? (trust and cooperative norms dimension) (2 points in total)
+* Homophobia, transphobia, or other discrimination against the LGBTQI+ community. (0.5 points)
+* Sexism (0.5 points)
+* Xenophobia (0.5 points)
+* Racism (0.5 points)
 
 ### Indicator considerations:
 
