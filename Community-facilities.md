@@ -34,9 +34,9 @@ For every facility present in the community, answer this question:
 
 **How frequent is the use of the community facilities?**
 1. Aren't used (0 points)
-2. Used once or twice a week. (0.46 points)
-3. Used three to four times a week. (0.92 points)
-4. Are used five to all days a week. (1.4 points)
+2. Used once or twice a week. (0.24 points)
+3. Used three to four times a week. (0.48 points)
+4. Are used five to all days a week. (0.72 points)
 
 ### Indicator considerations:
 
