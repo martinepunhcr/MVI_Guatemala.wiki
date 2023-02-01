@@ -22,37 +22,37 @@ Calculation:  The indicator is calculated by expert consultation. The tool is a 
 * Hospital
 * None (questionnaire ends)
 
-**How often are health facilities open?**
-* Every day of the week.
-* Only five days a week.
-* Less than five days a week.
+**How often are health facilities open?** (1 point)
+* Every day of the week. (0 points)
+* Only five days a week. (0.5 points)
+* Less than five days a week. (1 point)
 
-**Are 24-hour services available?**
-* Yes
-* No
+**Are 24-hour services available?** (1 point)
+* Yes (0 points)
+* No (1 punto)
 
-**How long are the waiting times for getting a basic health consultation?**
+**How long are the waiting times for getting a basic health consultation?** (1 point)
 * It is provided the same day people require it.
 * It takes more than one day to access it.
 * One week to have access.
 * More than one week.
 
-**The services available in all the languages (primarily indigenous ones) of the community?**
+**The services available in all the languages (primarily indigenous ones) of the community?** (2 point)
 * All the staff speaks the languages of the region.
 * Some staff speaks the languages of the region.
 * Staff only speaks Spanish.
 
-**How is the availability of medicines and other goods?**
+**How is the availability of medicines and other goods?** (1 point)
 * There are enough medicines to cover the necessities of the patients.
 * Some medicines are available, and the patients must buy others.
 * All the medicines have to be bought by the patients.
 
-**How often do some people have to move to another region (or even country) to access health services unavailable in the community?**
+**How often do some people have to move to another region (or even country) to access health services unavailable in the community?** (2 point)
 * Very often (nearly all patients have to do it).
 * Sometimes (only for strong diseases).
 * Never
 
-**Has the medical staff denied services because of discrimination against these groups?**
+**Has the medical staff denied services because of discrimination against these groups?** (2 point)
 * LGBTQI+ community
 * Women
 * Mayan people
