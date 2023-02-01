@@ -16,7 +16,7 @@ Calculation:  The indicator is calculated by expert consultation. The tool is a 
 
 ### Questionnaire:
 
-**Which health facilities are present in the community?**
+**Which health facilities are present in the community?** (this question doesn't have points assigned)
 * Health post
 * Health center
 * Hospital
