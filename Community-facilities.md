@@ -14,7 +14,7 @@ Questionnaire:
 
 ### Questionnaire:
 
-**Which community facilities are available?**
+**Which community facilities are available?** (1 point for each facility selected)
 1. Parks
 2. Libraries
 3. Museums
@@ -33,10 +33,10 @@ Questionnaire:
 For every facility present in the community, answer this question:
 
 **How frequent is the use of the community facilities?**
-1. Aren't used
-2. Used once or twice a week.
-3. Used three to four times a week.
-4. Are used five to all days a week.
+1. Aren't used (0 points)
+2. Used once or twice a week. (0.46 points)
+3. Used three to four times a week. (0.92 points)
+4. Are used five to all days a week. (1.4 points)
 
 ### Indicator considerations:
 
