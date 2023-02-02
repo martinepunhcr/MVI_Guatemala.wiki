@@ -32,37 +32,37 @@ Calculation:  The indicator is calculated by expert consultation. The tool is a 
 * No (1 punto)
 
 **How long are the waiting times for getting a basic health consultation?** (1 point)
-* It is provided the same day people require it.
-* It takes more than one day to access it.
-* One week to have access.
-* More than one week.
+* It is provided the same day people require it. (0 points)
+* It takes more than one day to access it. (0.33 points)
+* One week to have access. (0.66 points)
+* More than one week. (1 point)
 
 **The services available in all the languages (primarily indigenous ones) of the community?** (2 point)
-* All the staff speaks the languages of the region.
-* Some staff speaks the languages of the region.
-* Staff only speaks Spanish.
+* All the staff speaks the languages of the region. (0 points)
+* Some staff speaks the languages of the region. (1 point)
+* Staff only speaks Spanish. (2 points)
 
 **How is the availability of medicines and other goods?** (1 point)
-* There are enough medicines to cover the necessities of the patients.
-* Some medicines are available, and the patients must buy others.
-* All the medicines have to be bought by the patients.
+* There are enough medicines to cover the necessities of the patients. (0 points)
+* Some medicines are available, and the patients must buy others. (1 point)
+* All the medicines have to be bought by the patients. (2 points)
 
 **How often do some people have to move to another region (or even country) to access health services unavailable in the community?** (2 point)
-* Very often (nearly all patients have to do it).
-* Sometimes (only for strong diseases).
-* Never
+* Very often (nearly all patients have to do it). (0 points)
+* Sometimes (only for strong diseases). (1 point)
+* Never (2 points)
 
 **Has the medical staff denied services because of discrimination against these groups?** (2 point)
-* LGBTQI+ community
-* Women
-* Mayan people
-* Xinkas
-* Afrodescendents
-* Garifuna
-* Refugees
-* Foreigners
-* Elder people
-* Kids and adolescents
+* LGBTQI+ community (0.2 points)
+* Women (0.2 points)
+* Mayan people (0.2 points)
+* Xinkas (0.2 points)
+* Afrodescendents (0.2 points)
+* Garifuna (0.2 points)
+* Refugees (0.2 points)
+* Foreigners (0.2 points)
+* Elder people (0.2 points)
+* Kids and adolescents (0.2 points)
 
 ### Indicator considerations:
 
