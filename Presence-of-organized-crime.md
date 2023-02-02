@@ -12,41 +12,41 @@
 
 ### Questionnaire:
 
-**1. Which of these groups are present in the territory?**
-* Barrio 18
-* MS13
-* Zetas
-* Redes de tráfico de personas
-* Cartel Jalisco Nueva Generación
-* Los Huistas
-* Otro
+**1. Which of these groups are present in the territory?** (2 points)
+* Barrio 18 (0.29)
+* MS13 (0.29)
+* Zetas (0.29)
+* Redes de tráfico de personas (0.29)
+* Cartel Jalisco Nueva Generación (0.29)
+* Los Huistas (0.29)
+* Otro (0.29)
 
 Specify which other:
 
 The following questions have to be answered by each criminal organization enlisted.
 
-**2. How much do the community's people get involved with the criminal organization?**
-* Locals know the group's existence but don't get involved. 
-* Some community members get involved in the groups by doing basic tasks. For example, locals function as watchers for intruders, the community provides basic supplies (such as food), and people work in the building of infrastructure.
-* A grand percentage of the community seeks revenues by actively getting involved with criminal groups with activities like being guards or moving illicit goods. Activities such as using local businesses for money laundering are included too.
-* Criminal groups actively recruit locals forcibly or not.
+**2. How much do the community's people get involved with the criminal organization?** (2 points)
+* Locals know the group's existence but don't get involved. (0 points)
+* Some community members get involved in the groups by doing basic tasks. For example, locals function as watchers for intruders, the community provides basic supplies (such as food), and people work in the building of infrastructure. (0.66 points)
+* A grand percentage of the community seeks revenues by actively getting involved with criminal groups with activities like being guards or moving illicit goods. Activities such as using local businesses for money laundering are included too. (1.32 points)
+* Criminal groups actively recruit locals forcibly or not. (2 points)
 
-**3. Is the presence of the criminal group making a violent environment in the community?**
-* There isn't a violent environment.
-* People avoid some hours or areas because illicit activities are taking place.
-* Criminal groups seek revenue by extorting people and threatening them. There are murders often.
+**3. Is the presence of the criminal group making a violent environment in the community?** (2 points)
+* There isn't a violent environment. (0 points)
+* People avoid some hours or areas because illicit activities are taking place. (1 point)
+* Criminal groups seek revenue by extorting people and threatening them. There are murders often. (2 points)
 
 **4. Do people have been forcibly displaced because of the presence of the criminal organization?**
-* People don't have the necessity of leaving the community because of the presence of these groups.
-* Every month there is news of someone leaving the community because of threats made by a criminal organization.
-* Individuals flee the communities every week because of threats.
-* Whole families have to flee because of threats.
+* People don't have the necessity of leaving the community because of the presence of these groups. (0 points)
+* Every month there is news of someone leaving the community because of threats made by a criminal organization. (0.66 points)
+* Individuals flee the communities every week because of threats. (1.32 points)
+* Whole families have to flee because of threats. (2 points)
 
-**5. What is the relationship between local authorities and organized crime?**
-* Local authorities actively seek to fight criminal groups.
-* Local authorities recognize the presence of criminal groups but ignore them.
-* Local authorities accept bribes to facilitate the movement of illicit goods or activities.
-* Local authorities deploy public resources in favor of criminal groups.
+**5. What is the relationship between local authorities and organized crime?** (2 points)
+* Local authorities actively seek to fight criminal groups. (0 points)
+* Local authorities recognize the presence of criminal groups but ignore them. (0.66 points)
+* Local authorities accept bribes to facilitate the movement of illicit goods or activities. (1.32 points)
+* Local authorities deploy public resources in favor of criminal groups. (2 points)
 
 ### Indicator considerations
 
