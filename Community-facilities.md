@@ -6,9 +6,9 @@ Category: Community
 
 ### What does this indicator measure?
 
-Definition: A community facility is a physical place that benefits locals as a place for gathering for recreational, social, and educational activities. It can be managed by the government as a public service, by a private entity, or by a neighbor's committee.
+Definition: A community facility is a physical place that benefits locals for gathering for recreational, social, and educational activities. It can be managed by the government as a public service, by a private entity, or by a neighbor's committee.
 
-Calculation: The indicator is calculated by expert consultation. The tool is a questionnaire that aggregates points to measure the presence of adequate public facilities (administrative level 2). The maximum number of points (10) means that there is a good number of community facilities in use. Meanwhile, 0 means there aren't facilities, or they are rarely used.
+Calculation: The indicator is calculated by expert consultation. The tool is a questionnaire aggregating points to measure the presence of adequate public facilities (administrative level 2). The maximum number of points (10) means that there is a good number of community facilities in use. Meanwhile, 0 means there aren't facilities, or they are rarely used.
 
 Questionnaire:
 
@@ -37,6 +37,17 @@ For every facility present in the community, answer this question:
 2. Used once or twice a week. (0.24 points)
 3. Used three to four times a week. (0.48 points)
 4. Are used five to all days a week. (0.72 points)
+
+## Methodology for the calculation of the indicator
+
+The methodology for the calculation of this indicator is the sum of all the points that are assigned for each question selected. There are two types of questions that lead to different aggregation of points:
+* Single-choice questions: only the value of the chosen answer is counted.
+* Multiple-choice questions: all the points assigned to the various answers selected had to be added.
+
+All of the other questions used for this project follow the methodology described except this one on Community facilities. Conceptually there are two different variables measured: the number of facilities present in the territory, and the level of use they receive. The first variable is to register the facilities, and the second one evaluates them with their usage.
+For this reason, the number of points accumulated from the first question is then multiplied by the points that are assigned for the answer in the next question. This methodology was considered for two reasons:
+* Adding one point for each facility would surpass the maximum score of 10, therefore the values at the second question allow normalization of the data to the expected range.
+* If there was only an aggregation of points (including the points assigned to the second question) two territories with the same amount of facilities but one with high usage and the other one with no usage, would get a similar score. With multiplication, this is avoided and there is less chance of territories getting a similar amount of points.
 
 ### Indicator considerations:
 
