@@ -12,16 +12,16 @@
 
 ### Questionnaire:
 
-**1. How often there are people in human mobility transiting through the territory?**
+**1. How often there are people in human mobility transiting through the territory?** (if the answer **Never** is selected, then it has 0 points. Otherwise, the points will depend on the next two questions)
 * Very often (daily)
 * Sometimes (a few days a week)
 * Never (no days of the week)
 
-**2. On an average day, how many people in transit can be seen in the territory?** 
+**2. On an average day, how many people in transit can be seen in the territory?** (10 points)
 (skip logic - this question will appear just for the first two answers of question 1)
-* Very few, at most one or two a day
-* Some, between 2 and 10 daily
-* Many, more than 10 people a day
+* Very few, at most one or two a day (0 points)
+* Some, between 2 and 10 daily (5 points)
+* Many, more than 10 people a day (10 points)
 
 **3. Can you estimate the average number of people that transit the region by week?**
 (the answer is an estimated number)
