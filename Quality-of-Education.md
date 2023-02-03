@@ -22,30 +22,30 @@
 
 ### Questionnaire:
 
-**1. Are any of these reasons present in the territory that leads to the absence of students in schools?** (context dimension)
-* Working because families don't have enough income.
-* Temporary displacement of the family due to economic circumstances (for example families have to move because of the harvest season).
-* There aren't roads that facilitate movement between houses and schools.
-* Existing roads often collapse due to moderate to harsh weather conditions.
-* The presence of territorial conflicts or armed groups makes it unsafe for students to go to school.
-* There is a lack of trust in the education system.
-* Classes are suspended because of disruptive political events like protests (with the teacher's involvement or not).
+**1. Are any of these reasons present in the territory that leads to the absence of students in schools?** (context dimension) (4 points)
+* Working because families don't have enough income. (0.57 points)
+* Temporary displacement of the family due to economic circumstances (for example families have to move because of the harvest season). (0.57 points)
+* There aren't roads that facilitate movement between houses and schools. (0.57 points)
+* Existing roads often collapse due to moderate to harsh weather conditions. (0.57 points)
+* The presence of territorial conflicts or armed groups makes it unsafe for students to go to school. (0.57 points)
+* There is a lack of trust in the education system. (0.57 points)
+* Classes are suspended because of disruptive political events like protests (with the teacher's involvement or not). (0.57 points)
 
-**2. How many of these events occur frequently and affect the education system?** (input dimension)
-* Teachers and other staff don't receive the expected salary on time.
-* The schools have to be closed because of a lack of funds.
-* The education system suffers from financial cuts.
-* Each year government doesn't allocate enough resources.
-* Mass layoffs of teachers and staff.
-* Teachers don't have the minimum pedagogical training required.
+**2. How many of these events occur frequently and affect the education system?** (input dimension) (3 points)
+* Teachers and other staff don't receive the expected salary on time. (0.5 points)
+* The schools have to be closed because of a lack of funds. (0.5 points)
+* The education system suffers from financial cuts. (0.5 points)
+* Each year government doesn't allocate enough resources. (0.5 points)
+* Mass layoffs of teachers and staff. (0.5 points)
+* Teachers don't have the minimum pedagogical training required. (0.5 points)
 
-**3. Are any of these materials and infrastructure commonly or permanently absent in the schools?** (input dimension)
-* Roofs and walls are in good state and with high-quality materials.
-* There are bathrooms with all the needed requirements.
-* The floor is made of high-quality materials and in a good state.
-* There is access to drinking water.
-* Students receive sufficient food.
-* There are enough desks for each student and are in good condition.
+**3. Are any of these materials and infrastructure commonly or permanently absent in the schools?** (input dimension) (3 points)
+* Roofs and walls are in good state and with high-quality materials. (0.5 points)
+* There are bathrooms with all the needed requirements. (0.5 points)
+* The floor is made of high-quality materials and in a good state. (0.5 points)
+* There is access to drinking water. (0.5 points)
+* Students receive sufficient food. (0.5 points)
+* There are enough desks for each student and are in good condition. (0.5 points)
 
 It should be noted that all these materials have to be financed through the education system budget and not by personal spending made by staff or families.
 
