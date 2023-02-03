@@ -18,13 +18,22 @@
 * Never (no days of the week)
 
 **2. On an average day, how many people in transit can be seen in the territory?** (10 points)
-(skip logic - this question will appear just for the first two answers of question 1)
+(skip logic - this question will appear just for the first two answers to question 1)
 * Very few, at most one or two a day (0 points)
 * Some, between 2 and 10 daily (5 points)
 * Many, more than 10 people a day (10 points)
 
 **3. Can you estimate the average number of people that transit the region by week?**
 (the answer is an estimated number)
+
+## Methodology for the calculation of the indicator
+
+The methodology for calculating this indicator is the sum of all the points assigned for each answer selected. There are two types of questions that lead to different aggregation of points:
+* Single-choice questions: only the value of the chosen answer is counted.
+* Multiple-choice questions: all the points assigned to the various answers selected had to be added.
+
+In the case of the third question, there is a variation in the aggregation of points. Supposing all the data on the number of people in transit given by the experts is accurate. In that case, the final indicator should be that number and then it would be normalized in another stage of the index-building process.
+
 
 ### Indicator considerations:
 
