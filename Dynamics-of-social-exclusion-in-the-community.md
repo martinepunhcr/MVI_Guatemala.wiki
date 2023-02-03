@@ -51,6 +51,12 @@ For the Municipal Vulnerability Index, social exclusion has been narrowed to the
 * Xenophobia (0.5 points)
 * Racism (0.5 points)
 
+## Methodology for the calculation of the indicator
+
+The methodology for calculating this indicator is the sum of all the points assigned for each question selected. There are two types of questions that lead to different aggregation of points:
+* Single-choice questions: only the value of the chosen answer is counted.
+* Multiple-choice questions: all the points assigned to the various answers selected had to be added.
+
 ### Indicator considerations:
 
 **Data sources:** Expert consultation.
