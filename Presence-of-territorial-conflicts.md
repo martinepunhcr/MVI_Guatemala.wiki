@@ -48,6 +48,13 @@ To consider a confrontation between two actors in a territory as a conflict, it 
 * Government authorities try to control the conflict but fail to do so. (0.5 points)
 * Government officials do not try or are not allowed to interfere in the conflict. (1 point)
 
+## Methodology for the calculation of the indicator
+
+The methodology for calculating this indicator is the sum of all the points assigned for each answer selected. There are two types of questions that lead to different aggregation of points:
+* Single-choice questions: only the value of the chosen answer is counted.
+* Multiple-choice questions: all the points assigned to the various answers selected had to be added.
+
+
 ### Indicator considerations:
 
 **Data sources:**
