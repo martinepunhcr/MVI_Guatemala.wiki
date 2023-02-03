@@ -49,6 +49,12 @@
 
 It should be noted that all these materials have to be financed through the education system budget and not by personal spending made by staff or families.
 
+## Methodology for the calculation of the indicator
+
+The methodology for calculating this indicator is the sum of all the points assigned for each answer selected. There are two types of questions that lead to different aggregation of points:
+* Single-choice questions: only the value of the chosen answer is counted.
+* Multiple-choice questions: all the points assigned to the various answers selected had to be added.
+
 
 ### Indicator considerations
 
