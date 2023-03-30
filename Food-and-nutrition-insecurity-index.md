@@ -8,7 +8,7 @@ Category: Food security
 
 ### What does this indicator measure?
 
-Definition: A person is food insecure when they lack regular access to enough safe and nutritious food for normal growth and development and an active and healthy life.” (FAO, 2023).  Food insecurity begins with the compromise of food quality and variety and can lead to the worst state where there is no food for a day or more. 
+Definition: A person is food insecure when they lack regular access to enough safe and nutritious food for normal growth and development and an active and healthy life.” (FAO, 2012).  Food insecurity begins with the compromise of food quality and variety and can lead to the worst state where there is no food for a day or more. 
 
 Calculation: 
 
@@ -31,4 +31,4 @@ The final value of this indicator varies depending on the country or type of rep
 
 ### Bibliography:
 * Food and Agriculture Organization of the United Nations (n.d.). Hunger and food insecurity. https://www.fao.org/hunger/en/
-* World Food Program (2023). Monitoring Food Security. https://documents.wfp.org/stellent/groups/public/documents/manual_guide_proced/wfp243771.pdf?_ga=1.36679456.1808413406.1431936690
+* World Food Program (2012). Monitoring Food Security. https://documents.wfp.org/stellent/groups/public/documents/manual_guide_proced/wfp243771.pdf?_ga=1.36679456.1808413406.1431936690
