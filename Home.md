@@ -22,11 +22,11 @@ Vulnerable communities, households, and individuals cannot withstand hazards and
 
 The areas given to this dimension are as follows:
 * Socioeconomic: It includes general living conditions of a territory, like the state of the economy (GDP, unemployment, etc.); the habitability of houses; the access to adequate food intake; and public services. Only electricity and water services are incorporated into the public services categories because other services are included in the response capacity dimension.
-* Vulnerable groups: groups in society suffer from discriminatory structures and institutions. Usually, these characteristics have a historical origin in institutions like slavery that may have ended but still have a negative legacy in everyday life (UN, n.d.a.). This area has two categories: the presence of vulnerable groups (indigenous people, LGBTQI+, etc.) and exclusion patterns (like discrimination from public services). 
+* Vulnerable groups: groups in society suffer from discriminatory structures and institutions. Usually, these characteristics have a historical origin in institutions like slavery that may have ended but still have a negative legacy in everyday life (UN, n.d.). This area has two categories: the presence of vulnerable groups (indigenous people, LGBTQI+, etc.) and exclusion patterns (like discrimination from public services). 
 
 ## Threats
 
-The general definition of a threat is a recurrent phenomenon that may cause damage at the community, household, or individual level (UNDRR, n.d.a). The threats included in the A2SIT are the ones considered as root causes of forced displacement: armed conflict, generalized violence, violation of human rights, and natural or human-made disasters (UNHCR, n.d.a.).
+The general definition of a threat is a recurrent phenomenon that may cause damage at the community, household, or individual level (UNDRR, n.d.). The threats included in the A2SIT are the ones considered as root causes of forced displacement: armed conflict, generalized violence, violation of human rights, and natural or human-made disasters (UNHCR, n.d.).
 
 It’s important to emphasize that the A2SIT is a tool for building an index of UNHCR interest. Therefore, the selection of threats must be in accordance with the Agency’s mandate.
 
@@ -51,7 +51,7 @@ UNHCR’s core mandate is to provide international protection and humanitarian a
 
 These are the areas included in the human mobility dimension:
 * Forced displacement: it includes individuals and communities that have been forced to flee their places of habitual residence because of events like armed conflicts, generalized violence, and others (GPC Working Group, 2008). This area should include data on refugees, asylum seekers, internally displaced persons, and stateless people.
-* Mixed movements: It refers to a situation in which several people travel together using the same routes and means of transport but for different reasons (UNHCR, n.d.a.). In this area, data on people transiting and returnees should be included.
+* Mixed movements: It refers to a situation in which several people travel together using the same routes and means of transport but for different reasons (UNHCR, n.d.). In this area, data on people transiting and returnees should be included.
 
 ## Interrelation between dimensions
 
@@ -67,10 +67,10 @@ A limitation that should be remembered is that the A2SIT is not a predictive mod
 * United Nations (n.d.a.). Vulnerable Groups.
 * United Nations (2018). Global Compact on Refugees. chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.unhcr.org/5c658aed4.pdf
 * United Nations Framework Convention on Climate Change (2015). HUMAN MOBILITY IN THE CONTEXT OF CLIMET CHANGE. https://www.unhcr.org/5550ab359.pdf
-* United Nations High Commissioner for Refugees (n.d.a.). IDP definition. Emergency Handbook. https://emergency.unhcr.org/entry/44826/idp-definition
+* United Nations High Commissioner for Refugees (n.d.). IDP definition. Emergency Handbook. https://emergency.unhcr.org/entry/44826/idp-definition
 * United Nations Office for Disaster Risk Reduction (n.d.a). Hazard. Terminology. https://www.undrr.org/terminology/hazard
-* United Nations Office for Disaster Risk Reduction (n.d.a). Disaster. Terminology. https://www.undrr.org/terminology/disaster
-* United Nations Office for Disaster Risk Reduction (n.d.b). Vulnerability. Terminology. https://www.undrr.org/terminology/vulnerability
+* United Nations Office for Disaster Risk Reduction (n.d.b). Disaster. Terminology. https://www.undrr.org/terminology/disaster
+* United Nations Office for Disaster Risk Reduction (n.d.c). Vulnerability. Terminology. https://www.undrr.org/terminology/vulnerability
 * Pinto, G., Attwood, J., Birkeland, N. & Solheim, H. (2014). Exploring the Links between Displacement, Vulnerability, Resilience. Procedia Economics and Finance, 18, 849-856. https://doi.org/10.1016/S2212-5671(14)01010-7
 
 
