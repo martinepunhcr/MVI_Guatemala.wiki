@@ -18,6 +18,7 @@ Calculation:
 ![image](https://user-images.githubusercontent.com/122485754/228975394-2f797c0a-9a48-42c9-9317-a7e7c3a9ecab.png)
 
 Numerator: # of legal claims related to domestic violence in a territory.
+
 Denominator: Total population that lives in the territory. 
 
 ### Indicator considerations:
