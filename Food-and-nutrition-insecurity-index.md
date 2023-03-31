@@ -10,7 +10,7 @@ Category: Food security
 
 Definition: A person is food insecure when they lack regular access to enough safe and nutritious food for normal growth and development and an active and healthy life.” (FAO, 2012).  Food insecurity begins with the compromise of food quality and variety and can lead to the worst state where there is no food for a day or more. 
 
-Calculation: 
+### Calculation: 
 
 * Unit of measure:
 * Formula:
