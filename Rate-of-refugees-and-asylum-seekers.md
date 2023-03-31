@@ -19,6 +19,7 @@ Calculation:
 
 
 Numerator: # of refugees and asylum seekers that live in a territory (administrative level 2).
+
 Denominator: the total population that lives in the territory (administrative level 2). 
 
 ### Indicator considerations:
