@@ -10,7 +10,7 @@ Category: Gender-based violence
 
 Definition: Violence against women is any act of gender-based violence that leads to physical, sexual, or mental harm to women. Other forms of violence against women include threats, deprivation of liberty, or coercion. This type of violence can occur in public or private life (WHO, 2021).
 
-Calculation: 
+### Calculation: 
 
 * Unit of measure: Crimes against women.
 * Formula:
