@@ -30,5 +30,6 @@ Denominator: Total population that lives in the territory.
 
 **Comments and limitations:** 
 
-### Bibliography: UNESCO defines basic education as the “Whole range of educational activities, taking place in various settings, that aim to meet basic learning needs as defined in the World Declaration on Education for All”. It’s important to adapt the measure in accordance with the levels of education that exist in the country of study.
+### Bibliography:
+* UNESCO defines basic education as the “Whole range of educational activities, taking place in various settings, that aim to meet basic learning needs as defined in the World Declaration on Education for All”. It’s important to adapt the measure in accordance with the levels of education that exist in the country of study.
 
