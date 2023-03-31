@@ -10,7 +10,7 @@ Category: Living place
 
 Definition: Homelessness is considered the inability of people to enjoy a permanent accommodation. This concept is divided in two main branches. The first one is called the “rough sleepers” and accounts for the people living on the street. The second one is people living in inadequate or insufficient housing, like tents, camps, or shelters (Salcedo, 2018).
 
-Calculation: 
+### Calculation: 
 
 * Unit of measure: Homeless people and people living in shelters.
 * Formula:
