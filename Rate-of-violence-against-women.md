@@ -18,6 +18,7 @@ Calculation:
 ![image](https://user-images.githubusercontent.com/122485754/228973278-4f52fe57-da7f-4710-93a6-5f9436dc90b4.png)
 
 Numerator: # of legal claims related to violence against women in a territory.
+
 Denominator: Total population that lives in the territory. 
 
 ### Indicator considerations:
