@@ -10,7 +10,7 @@ Category: Domestic violence
 
 Definition: Domestic violence is defined as a pattern of abuse that one person commits to another with the objective of gaining or maintaining power or control over that person. This type of violence occurs between two or more people that have an intimate relationship. The means used to maintain control over someone include any form of physical, sexual, emotional, economic, or psychological abuse (UN, n.d.).
 
-Calculation: 
+### Calculation: 
 
 * Unit of measure: Crimes of domestic violence.
 * Formula:
