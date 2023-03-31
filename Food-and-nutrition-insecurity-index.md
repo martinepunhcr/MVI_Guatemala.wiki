@@ -12,7 +12,6 @@ Definition: A person is food insecure when they lack regular access to enough sa
 
 ### Calculation: 
 
-* Unit of measure:
 * Formula:
 
 
