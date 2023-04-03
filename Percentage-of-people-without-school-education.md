@@ -29,6 +29,3 @@ Denominator: Total population that lives in the territory.
 * Data from national education office
 
 **Comments and limitations:** An alternative to this indicator is the illiteracy rate, which measures the percentage of people in a territory that doesn’t know how to read and write. The reason to not use that indicator is that in the framework is considered a vulnerability to having illiterate people in a territory and having a low completion rate.
-
-### Bibliography:
-
