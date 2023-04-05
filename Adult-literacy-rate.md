@@ -1,4 +1,4 @@
-# Literacy rate in people over 15 years of age
+# Adult literacy rate
 
 Dimension: Response capacity
 
